@@ -1,161 +1,82 @@
-# About Me
-
-Sophomore at **Indian Institute of Information Technology Una (IIIT Una)**.
-
-**Web Developer @ IIIT Una** | **Top 5 Contributor – Hacktoberfest 2026** | **Undergraduate Engineering Scholar @ IIITU ACM Student Chapter**
-
-Working with **C, C++, Python, JavaScript, TypeScript, Node.js, Express.js, MongoDB, PostgreSQL, MySQL, NumPy, and Pandas**.
-
-Currently focused on **Backend Development, Generative AI, Machine Learning, Data Structures & Algorithms (DSA), and DevOps**.
-
----
-
-# Tech Stack
-
-<div align="center">
-
-### Languages
-
-![C](https://img.shields.io/badge/C-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white)
-![C++](https://img.shields.io/badge/C++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
-![JavaScript](https://img.shields.io/badge/JavaScript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)
-![TypeScript](https://img.shields.io/badge/TypeScript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white)
-![Java](https://img.shields.io/badge/Java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white)
-![Kotlin](https://img.shields.io/badge/Kotlin-%237F52FF.svg?style=for-the-badge&logo=kotlin&logoColor=white)
-
-### Web Development
-
-![HTML5](https://img.shields.io/badge/HTML5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white)
-![Express.js](https://img.shields.io/badge/Express.js-%23000000.svg?style=for-the-badge&logo=express&logoColor=white)
-![React](https://img.shields.io/badge/React-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)
-
-### Databases
-
-![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white)
-
-### Machine Learning & AI
-
-![NumPy](https://img.shields.io/badge/NumPy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white)
-![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
-
-### Cloud & Tools
-
-![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazonwebservices&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-
-</div>
-
----
-
-# GitHub Stats
-
-<!-- cool-readme:start -->
-<!-- Cards by github-cool-readme: https://github.com/pedrocatalao/github-cool-readme -->
-<p align="center">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/GarvSaxena/GarvSaxena/cards/about-dark.svg">
-  <img src="https://raw.githubusercontent.com/GarvSaxena/GarvSaxena/cards/about-light.svg" width="400" alt="About">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
+  <img src="assets/banner-light.svg" alt="Garv Saxena — Curious mind. Useful code." width="100%">
 </picture>
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/GarvSaxena/GarvSaxena/cards/summary-dark.svg">
-  <img src="https://raw.githubusercontent.com/GarvSaxena/GarvSaxena/cards/summary-light.svg" width="400" alt="GitHub stats">
-</picture>
-</p>
-<p align="center">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/GarvSaxena/GarvSaxena/cards/contributions-dark.svg">
-  <img src="https://raw.githubusercontent.com/GarvSaxena/GarvSaxena/cards/contributions-light.svg" width="400" alt="Notable contributions">
-</picture>
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/GarvSaxena/GarvSaxena/cards/languages-dark.svg">
-  <img src="https://raw.githubusercontent.com/GarvSaxena/GarvSaxena/cards/languages-light.svg" width="400" alt="Most used languages">
-</picture>
-</p>
-<p align="center">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/GarvSaxena/GarvSaxena/cards/streaks-dark.svg">
-  <img src="https://raw.githubusercontent.com/GarvSaxena/GarvSaxena/cards/streaks-light.svg" width="400" alt="Streaks">
-</picture>
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/GarvSaxena/GarvSaxena/cards/weekly-dark.svg">
-  <img src="https://raw.githubusercontent.com/GarvSaxena/GarvSaxena/cards/weekly-light.svg" width="400" alt="Weekly rhythm">
-</picture>
-</p>
-<p align="center">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/GarvSaxena/GarvSaxena/cards/repos-dark.svg">
-  <img src="https://raw.githubusercontent.com/GarvSaxena/GarvSaxena/cards/repos-light.svg" width="400" alt="Top repos">
-</picture>
-</p>
-<!-- cool-readme:end -->
 
----
+## About
 
-# Open Source Contributions
+I'm **Garv Saxena**, a Computer Science and Engineering sophomore at **IIIT Una** (2029). I build practical web tools, backend systems, and AI products — and contribute to the open-source projects I use.
 
-### Organizations & Projects
+- **Now** — building practical web tools and growing my backend skills; contributing to Apache ShenYu and Apicurio Registry
+- **Roles** — Web Developer @ IIIT Una · Undergraduate Engineering Scholar @ IIIT Una ACM Student Chapter
+- **Highlight** — Top 5 contributor, Hacktoberfest 2026
 
-<div align="center">
+## Stack
 
-<table>
-  <tr>
-    <th>Organization / Project</th>
-    <th>Repository</th>
-  </tr>
-  <tr>
-    <td>Apache ShenYu</td>
-    <td><a href="https://github.com/apache/shenyu">apache/shenyu</a></td>
-  </tr>
-  <tr>
-    <td>OpsiMate</td>
-    <td><a href="https://github.com/OpsiMate/OpsiMate">OpsiMate/OpsiMate</a></td>
-  </tr>
-  <tr>
-    <td>Hiero</td>
-    <td><a href="https://github.com/hiero-ledger">hiero-ledger</a></td>
-  </tr>
-  <tr>
-    <td>Apicurio</td>
-    <td><a href="https://github.com/Apicurio">Apicurio</a></td>
-  </tr>
-  <tr>
-    <td>Img2Num</td>
-    <td><a href="https://github.com/Img2Num">Img2Num</a></td>
-  </tr>
-  <tr>
-    <td>Oaklight / LLM Rosetta</td>
-    <td><a href="https://github.com/Oaklight/llm-rosetta">Oaklight/llm-rosetta</a></td>
-  </tr>
-  <tr>
-    <td>Generic</td>
-    <td><a href="https://github.com/zyedidia/generic">zyedidia/generic</a></td>
-  </tr>
-</table>
+| Area | Toolkit |
+| --- | --- |
+| Languages | `C` · `C++` · `Java` · `Python` · `JavaScript` · `TypeScript` · `Kotlin` |
+| Frontend | `HTML` · `CSS` · `React` |
+| Backend | `Node.js` · `Express.js` · `FastAPI` · `REST APIs` · `JWT` |
+| AI / ML | `NumPy` · `Pandas` · `LangChain` |
+| Data | `MongoDB` · `PostgreSQL` · `MySQL` · `Redis` · `Cloudflare R2` |
+| Tools | `AWS` · `Git` · `GitHub` · `Linux` |
 
-</div>
+## Selected work
 
----
+| Project | What it does | Stack |
+| --- | --- | --- |
+| **[Repo Deployer](https://github.com/GarvSaxena/Repo-Deployer)** | Queues builds for public GitHub repositories and serves the static output from Cloudflare R2 | `React` `Vite` `Node.js` `TypeScript` `Redis` `Cloudflare R2` |
+| **[Code Archaeologist](https://github.com/GarvSaxena/Code-Archaeologist-cli)** | Scans a repository for structure, TODOs and code metrics in one pass; writes a JSON report | `Node.js` `TypeScript` `CLI` |
+| **[URL Shortener](https://github.com/GarvSaxena/url-shortner)** | Short links with JWT auth, redirects and per-link visit counts | `Node.js` `Express` `MongoDB` |
+| **[AutoLock](https://github.com/GarvSaxena/AutoLock)** | Locks a Windows workstation when its paired phone leaves Wi-Fi range and the PC is idle | `Node.js` `Windows` `Telegram Bot API` |
+| **[AI Article Summarizer](https://github.com/GarvSaxena/Ai-summarizer)** | Chrome extension that turns article text into brief, detailed or bullet summaries | `JavaScript` `Chrome Extensions API` `Gemini API` |
+| **[Full Stack Blog App](https://github.com/GarvSaxena/BLOG-APP)** | Image-led posts with comments | `Node.js` `Express` `MongoDB` `EJS` |
 
-# Profile Visitors
+More at **[garvsaxena.vercel.app](https://garvsaxena.vercel.app/)** · [resume](https://garvsaxena.vercel.app/resume.pdf)
 
-<div align="center">
+## Notable Contributions
 
+20 merged pull requests across 14 repositories, plus 9 open.
 
-<a href="https://gitviewsmap.onrender.com/GarvSaxena">
-  <img src="https://gitviewsmap.onrender.com/badge/GarvSaxena.svg" alt="GitViewsMap Visitor Badge" />
-</a>
+### Merged
 
-<br/>
+| Repository | PR | Contribution |
+| --- | --- | --- |
+| `hiero-ledger/hiero-sdk-js` | [#4811](https://github.com/hiero-ledger/hiero-sdk-js/pull/4811) | Retry EVM account auto-creation on `THROTTLED_AT_CONSENSUS` |
+| `OpsiMate/OpsiMate` | [#1212](https://github.com/OpsiMate/OpsiMate/pull/1212) | Added playground book-demo API integration tests |
+| `pacocartones/free-llm-api-hub` | [#394](https://github.com/pacocartones/free-llm-api-hub/pull/394) | Clarified Modal commercial-use terms |
+| `zyedidia/generic` | [#65](https://github.com/zyedidia/generic/pull/65) | Added `HashSet` union operation |
+| `AOSSIE-Org/OrgExplorer` | [#338](https://github.com/AOSSIE-Org/OrgExplorer/pull/338) | Fixed invalid dates in merge-time calculation |
+| `lingdojo/kana-dojo` | [#32140](https://github.com/lingdojo/kana-dojo/pull/32140) | Added the Taisho Cafe theme |
+| `apache/infrastructure-website` | [#292](https://github.com/apache/infrastructure-website/pull/292) · [#291](https://github.com/apache/infrastructure-website/pull/291) | Logo alt text, search and header accessibility |
+| `beautifier/js-beautify` | [#2431](https://github.com/beautifier/js-beautify/pull/2431) | Auto-focus text input after clicking clear |
+| `Devteam-IIITU/iiitu-website` | [#618](https://github.com/Devteam-IIITU/iiitu-website/pull/618) | Added team member profiles and photos |
+| `Devteam-IIITU/AAVESH-Website` | [#3](https://github.com/Devteam-IIITU/AAVESH-Website/pull/3) · [#2](https://github.com/Devteam-IIITU/AAVESH-Website/pull/2) · [#1](https://github.com/Devteam-IIITU/AAVESH-Website/pull/1) | Updated team members and fresher department listings |
+| `EPMOCIIITU/WEB2` | [#8](https://github.com/EPMOCIIITU/WEB2/pull/8) · [#4](https://github.com/EPMOCIIITU/WEB2/pull/4) | Event publish/unpublish toggle; dashboard improvements and edit-profile modal |
+| `mohitjoshi-hey/leads-tracker-extension` | [#10](https://github.com/mohitjoshi-hey/leads-tracker-extension/pull/10) · [#4](https://github.com/mohitjoshi-hey/leads-tracker-extension/pull/4) · [#6](https://github.com/mohitjoshi-hey/leads-tracker-extension/pull/6) | Input focus and delete controls for saved inputs; README update |
+| `Utkarsh-rwt/SIH---AI-BID-COMPILENCE` | [#2](https://github.com/Utkarsh-rwt/SIH---AI-BID-COMPILENCE/pull/2) | Frontend |
+| `Utkarsh-rwt/PeerToPeerPlagrismDetector` | [#7](https://github.com/Utkarsh-rwt/PeerToPeerPlagrismDetector/pull/7) | Fixed favicon issue |
 
+### Open
 
-</div>
+| Repository | PR | Contribution |
+| --- | --- | --- |
+| `apache/shenyu` | [#8452](https://github.com/apache/shenyu/pull/8452) | Reconcile namespace-scoped `REFRESH` in node and path config centers |
+| `Apicurio/apicurio-registry` | [#10531](https://github.com/Apicurio/apicurio-registry/pull/10531) | Exclude draft versions from compatibility-rule baselines |
+| `assimp/assimp` | [#7091](https://github.com/assimp/assimp/pull/7091) | Fix null-dereference when an FBX layer has no index token |
+| `GeomScale/volesti` | [#530](https://github.com/GeomScale/volesti/pull/530) | Fix broken site-absolute links in README and CONTRIBUTING |
+| `AOSSIE-Org/Perspective` | [#194](https://github.com/AOSSIE-Org/Perspective/pull/194) | Hybrid dynamic trending topics engine |
+| `CircuitVerse/CircuitVerse` | [#7416](https://github.com/CircuitVerse/CircuitVerse/pull/7416) · [#7333](https://github.com/CircuitVerse/CircuitVerse/pull/7333) | Notification dropdown fixes; Getting Started dropdown toggle |
+| `Nidhikhare12/OsdagBridge` | [#108](https://github.com/Nidhikhare12/OsdagBridge/pull/108) | Repeat report table headers; add UR and material charts |
+| `GarvSaxena/OsdagBridge` | [#1](https://github.com/GarvSaxena/OsdagBridge/pull/1) | Parametric 3D CAD substructure with IFC integration |
 
----
+Full list on the portfolio's [open-source page](https://garvsaxena.vercel.app/opensource).
 
+## Activity
+
+<img src="activity-graph.svg" alt="Garv's GitHub contribution graph over the last year" width="100%">
+
+## Elsewhere
+
+[Portfolio](https://garvsaxena.vercel.app/) · [Resume](https://garvsaxena.vercel.app/resume.pdf) · [LinkedIn](https://www.linkedin.com/in/garvsaxena07/) · [X](https://x.com/GARVSAXENA16) · [LeetCode](https://leetcode.com/u/GarvSaxena/) · [CodeChef](https://www.codechef.com/users/garvsaxena) · [Email](mailto:messagegarv32@gmail.com)
