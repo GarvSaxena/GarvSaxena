@@ -70,6 +70,20 @@ Currently focused on **Backend Development, Generative AI, Machine Learning, Dat
 
 ---
 
+# Notable Contributions
+
+<!-- cool-readme:start -->
+<!-- Cards by github-cool-readme: https://github.com/pedrocatalao/github-cool-readme -->
+<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/GarvSaxena/GarvSaxena/cards/contributions-dark.svg">
+  <img src="https://raw.githubusercontent.com/GarvSaxena/GarvSaxena/cards/contributions-light.svg" width="400" alt="Notable contributions">
+</picture>
+</p>
+<!-- cool-readme:end -->
+
+---
+
 # Open Source Contributions
 
 ### Organizations & Projects
