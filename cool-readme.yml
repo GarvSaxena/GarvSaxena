@@ -4,9 +4,9 @@ count:
   private: false
   orgs: false
 look:
-  style: dotmatrix
+  style: classic
   color: cyber
-  background: "0b0614"
+  background: none
   animations: true
 cards:
   about:
