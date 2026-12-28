@@ -1,0 +1,8 @@
+user: GarvSaxena
+show: [contributions]
+count:
+  private: false
+  orgs: false
+look:
+  style: classic
+  color: github
