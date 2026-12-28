@@ -1,15 +1,14 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
-  <img src="assets/banner-light.svg" alt="Garv Saxena — Curious mind. Useful code." width="100%">
-</picture>
+## About Me
 
-## About
+Sophomore at **Indian Institute of Information Technology Una (IIIT Una)**.
 
-I'm **Garv Saxena**, a Computer Science and Engineering sophomore at **IIIT Una** (2029). I build practical web tools, backend systems, and AI products — and contribute to the open-source projects I use.
+**Web Developer @ IIIT Una** | **Top 5 Contributor — Hacktoberfest 2026** | **Undergraduate Engineering Scholar @ IIITU ACM Student Chapter**
 
-- **Now** — building practical web tools and growing my backend skills; contributing to Apache ShenYu and Apicurio Registry
-- **Roles** — Web Developer @ IIIT Una · Undergraduate Engineering Scholar @ IIIT Una ACM Student Chapter
-- **Highlight** — Top 5 contributor, Hacktoberfest 2026
+Working with **C, C++, Python, JavaScript, TypeScript, Node.js, Express.js, MongoDB, PostgreSQL, MySQL, NumPy, and Pandas**.
+
+Currently focused on **Backend Development, Generative AI, Machine Learning, Data Structures & Algorithms (DSA), and DevOps**.
+
+---
 
 ## Stack
 
@@ -21,6 +20,8 @@ I'm **Garv Saxena**, a Computer Science and Engineering sophomore at **IIIT Una*
 | AI / ML | `NumPy` · `Pandas` · `LangChain` |
 | Data | `MongoDB` · `PostgreSQL` · `MySQL` · `Redis` · `Cloudflare R2` |
 | Tools | `AWS` · `Git` · `GitHub` · `Linux` |
+
+---
 
 ## Selected work
 
@@ -35,9 +36,24 @@ I'm **Garv Saxena**, a Computer Science and Engineering sophomore at **IIIT Una*
 
 More at **[garvsaxena.vercel.app](https://garvsaxena.vercel.app/)** · [resume](https://garvsaxena.vercel.app/resume.pdf)
 
+---
+
 ## Notable Contributions
 
-20 merged pull requests across 14 repositories, plus 9 open.
+<!-- cool-readme:start -->
+<!-- Cards by github-cool-readme: https://github.com/pedrocatalao/github-cool-readme -->
+<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/GarvSaxena/GarvSaxena/cards/contributions-dark.svg">
+  <img src="https://raw.githubusercontent.com/GarvSaxena/GarvSaxena/cards/contributions-light.svg" width="400" alt="Notable contributions">
+</picture>
+</p>
+<!-- cool-readme:end -->
+
+<p align="center">More on the <a href="https://garvsaxena.vercel.app/opensource">open-source page</a>.</p>
+
+<details>
+<summary><b>All pull requests</b> — 20 merged · 9 open</summary>
 
 ### Merged
 
@@ -71,12 +87,25 @@ More at **[garvsaxena.vercel.app](https://garvsaxena.vercel.app/)** · [resume](
 | `Nidhikhare12/OsdagBridge` | [#108](https://github.com/Nidhikhare12/OsdagBridge/pull/108) | Repeat report table headers; add UR and material charts |
 | `GarvSaxena/OsdagBridge` | [#1](https://github.com/GarvSaxena/OsdagBridge/pull/1) | Parametric 3D CAD substructure with IFC integration |
 
-Full list on the portfolio's [open-source page](https://garvsaxena.vercel.app/opensource).
+</details>
+
+---
 
 ## Activity
 
 <img src="activity-graph.svg" alt="Garv's GitHub contribution graph over the last year" width="100%">
 
+---
+
 ## Elsewhere
 
-[Portfolio](https://garvsaxena.vercel.app/) · [Resume](https://garvsaxena.vercel.app/resume.pdf) · [LinkedIn](https://www.linkedin.com/in/garvsaxena07/) · [X](https://x.com/GARVSAXENA16) · [LeetCode](https://leetcode.com/u/GarvSaxena/) · [CodeChef](https://www.codechef.com/users/garvsaxena) · [Email](mailto:messagegarv32@gmail.com)
+<p align="center">
+  <a href="https://garvsaxena.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-2D5BDE?style=flat-square&logo=vercel&logoColor=white" alt="Portfolio"></a>
+  <a href="https://garvsaxena.vercel.app/resume.pdf"><img src="https://img.shields.io/badge/Resume-F0522D?style=flat-square&logo=readdotcv&logoColor=white" alt="Resume"></a>
+  <a href="https://github.com/GarvSaxena"><img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub"></a>
+  <a href="https://www.linkedin.com/in/garvsaxena07/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="https://x.com/GARVSAXENA16"><img src="https://img.shields.io/badge/X-000000?style=flat-square&logo=x&logoColor=white" alt="X"></a>
+  <a href="https://leetcode.com/u/GarvSaxena/"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=flat-square&logo=leetcode&logoColor=black" alt="LeetCode"></a>
+  <a href="https://www.codechef.com/users/garvsaxena"><img src="https://img.shields.io/badge/CodeChef-5B4638?style=flat-square&logo=codechef&logoColor=white" alt="CodeChef"></a>
+  <a href="mailto:messagegarv32@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email"></a>
+</p>
