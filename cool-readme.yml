@@ -1,8 +1,23 @@
 user: GarvSaxena
-show: [contributions]
+show: [about, summary, contributions, languages, streaks, weekly, repos]
 count:
   private: false
   orgs: false
 look:
-  style: classic
-  color: github
+  style: dotmatrix
+  color: cyber
+  background: "0b0614"
+  animations: true
+cards:
+  about:
+    title: About
+    headline: "Hi, I'm *Garv*"
+    lines:
+      - "Sophomore at IIIT Una, building backends and open-source tools."
+      - "Contributor to Apache ShenYu, Apicurio, Hiero, Assimp and more."
+    facts:
+      Role: "Web Developer @ IIIT Una"
+      Highlight: "Top 5 Contributor - Hacktoberfest 2026"
+      Focus: "Backend, GenAI, ML, DSA"
+  contributions:
+    open: true
