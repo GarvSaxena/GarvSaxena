@@ -56,28 +56,42 @@ Currently focused on **Backend Development, Generative AI, Machine Learning, Dat
 
 # GitHub Stats
 
-<div align="center">
-
-<img height="170" src="https://github-readme-stats.shion.dev/api?username=GarvSaxena&show_icons=true&theme=github_dark&hide_border=true&include_all_commits=true&count_private=true" alt="Garv's GitHub Stats" />
-
-<img height="170" src="https://streak-stats.demolab.com?user=GarvSaxena&theme=github-dark&hide_border=true" alt="Garv's GitHub Streak" />
-
-<br/>
-
-<img src="https://github-readme-stats.shion.dev/api/top-langs/?username=GarvSaxena&layout=compact&theme=github_dark&hide_border=true" alt="Most Used Languages" />
-
-</div>
-
----
-
-# Notable Contributions
-
 <!-- cool-readme:start -->
 <!-- Cards by github-cool-readme: https://github.com/pedrocatalao/github-cool-readme -->
 <p align="center">
 <picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/GarvSaxena/GarvSaxena/cards/about-dark.svg">
+  <img src="https://raw.githubusercontent.com/GarvSaxena/GarvSaxena/cards/about-light.svg" width="400" alt="About">
+</picture>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/GarvSaxena/GarvSaxena/cards/summary-dark.svg">
+  <img src="https://raw.githubusercontent.com/GarvSaxena/GarvSaxena/cards/summary-light.svg" width="400" alt="GitHub stats">
+</picture>
+</p>
+<p align="center">
+<picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/GarvSaxena/GarvSaxena/cards/contributions-dark.svg">
   <img src="https://raw.githubusercontent.com/GarvSaxena/GarvSaxena/cards/contributions-light.svg" width="400" alt="Notable contributions">
+</picture>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/GarvSaxena/GarvSaxena/cards/languages-dark.svg">
+  <img src="https://raw.githubusercontent.com/GarvSaxena/GarvSaxena/cards/languages-light.svg" width="400" alt="Most used languages">
+</picture>
+</p>
+<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/GarvSaxena/GarvSaxena/cards/streaks-dark.svg">
+  <img src="https://raw.githubusercontent.com/GarvSaxena/GarvSaxena/cards/streaks-light.svg" width="400" alt="Streaks">
+</picture>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/GarvSaxena/GarvSaxena/cards/weekly-dark.svg">
+  <img src="https://raw.githubusercontent.com/GarvSaxena/GarvSaxena/cards/weekly-light.svg" width="400" alt="Weekly rhythm">
+</picture>
+</p>
+<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/GarvSaxena/GarvSaxena/cards/repos-dark.svg">
+  <img src="https://raw.githubusercontent.com/GarvSaxena/GarvSaxena/cards/repos-light.svg" width="400" alt="Top repos">
 </picture>
 </p>
 <!-- cool-readme:end -->
